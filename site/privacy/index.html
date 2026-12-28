@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informativa sulla privacy di ARRGH</title><meta name="robots" content="index,follow"><style>body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:#1b1b1f}
+main{max-width:46rem;margin:0 auto;padding:2rem 1.25rem 4rem}h1{font-size:2rem;line-height:1.2}h2{margin-top:2.2rem;font-size:1.3rem}
+a{color:#6b4dd6}code{background:rgba(127,127,127,.18);padding:.1em .35em;border-radius:4px}.lang{font-size:.95rem;margin-bottom:1rem}
+@media(prefers-color-scheme:dark){body{background:#11121a;color:#e6e6ee}a{color:#b9a6ff}}</style></head>
+<body><main><div class="lang"><a href="en/">English</a></div>
+<h1>Informativa sulla privacy di ARRGH</h1>
+<p>Ultimo aggiornamento: 12 dicembre 2026</p>
+<p>ARRGH è un'app Android che funziona come pannello di controllo per servizi che <strong>tu</strong> installi e gestisci sui <strong>tuoi</strong> server (per esempio Sonarr, Radarr, Prowlarr, Seerr, Tautulli e client di download come Transmission, qBittorrent, Deluge, SABnzbd, NZBGet). Questa informativa spiega quali dati tratta l'app, dove vanno e dove restano.</p>
+<p><strong>In breve: lo sviluppatore non riceve nessun dato.</strong> ARRGH non ha account, non ha server dello sviluppatore, non contiene pubblicità, strumenti di analisi o di segnalazione degli arresti anomali (crash).</p>
+<h2>1. Titolare e contatti</h2>
+<p>Sviluppatore: The Pirate Studio<br>
+Contatto per la privacy: <a href="mailto:support@arrgh.app">support@arrgh.app</a></p>
+<p>Poiché l'app non trasmette dati allo sviluppatore, lo sviluppatore non conserva dati personali degli utenti dell'app. I dati restano sul tuo telefono e sui server che configuri tu, dei quali sei tu il titolare.</p>
+<h2>2. Dati salvati sul telefono</h2>
+<p>Tutto resta nella memoria privata dell'app, non accessibile alle altre app:</p>
+<ul>
+<li><strong>Accessi ai servizi</strong>: indirizzi, chiavi API, nomi utente e password dei servizi che aggiungi, ed eventuali token di Cloudflare Access e certificati. Sono cifrati con AES-256-GCM e la chiave sta nell'Android Keystore (non esportabile). Con il blocco attivo (predefinito) la chiave si usa solo dopo lo sblocco con biometria o PIN.</li>
+<li><strong>Preferenze</strong>: tema, filtri, librerie nascoste, indexer esclusi, ultime ricerche su Prowlarr, cartelle preferite, abbinamenti tra download e copertine.</li>
+<li><strong>Immagini in cache</strong>: locandine e sfondi già scaricati, per non riscaricarli.</li>
+<li><strong>Widget</strong>: se lo attivi, i numeri scelti da te (per esempio velocità e download attivi) vengono salvati in chiaro per poterli mostrare sulla schermata Home anche con l'app bloccata. Nessuna chiave o password.</li>
+<li><strong>Notifiche</strong> (facoltative, spente per impostazione predefinita): se le accendi, l'app conserva una seconda copia degli accessi ai servizi, cifrata nell'Android Keystore ma utilizzabile senza sblocco, per poter controllare i servizi ad app chiusa; conserva inoltre lo stato dell'ultimo controllo (identificativi dei download in corso, data dell'ultimo arrivo, identificativi delle richieste). Quando spegni le notifiche la copia e lo stato vengono cancellati.</li>
+</ul>
+<p>Il backup automatico di Android è disattivato: questi dati non finiscono nel backup cloud del telefono. Disinstallando l'app vengono cancellati.</p>
+<h2>3. Con chi si collega l'app</h2>
+<ul>
+<li><strong>I tuoi server</strong>: l'app si collega solo agli indirizzi che inserisci tu, per leggere e comandare i servizi (elenco dei download, libreria, richieste, statistiche di Plex tramite Tautulli). I dati che vedi nell'app (titoli, cronologia di visione, nomi degli utenti del tuo Plex) arrivano dai tuoi server e non vengono inviati altrove.</li>
+<li><strong>Locandine da TMDB e TheTVDB</strong>: le immagini dei titoli che non stanno sui tuoi server (copertine dei download, titoli di Esplora) vengono scaricate direttamente da <code>image.tmdb.org</code> o dai server di immagini indicati da Sonarr, Radarr e Seerr (per esempio TheTVDB). Come per ogni immagine sul web, quei servizi vedono l'indirizzo IP del telefono e quale immagine viene chiesta. L'app non invia loro altro. Si applicano le informative di <a href="https://www.themoviedb.org/privacy-policy" rel="noopener">TMDB</a> e di <a href="https://thetvdb.com" rel="noopener">TheTVDB</a>.</li>
+<li><strong>Wake-on-LAN</strong> (se lo usi): l'app invia un pacchetto di risveglio nella tua rete locale.</li>
+<li><strong>Google Play</strong>: l'installazione, gli aggiornamenti e l'eventuale pagamento passano da Google Play secondo le condizioni di Google. Lo sviluppatore non riceve i tuoi dati di pagamento.</li>
+</ul>
+<p>L'app non usa servizi di notifica push: le notifiche sono calcolate sul telefono.</p>
+<h2>4. Permessi Android</h2>
+<ul>
+<li><strong>Internet</strong>: per collegarsi ai tuoi server e scaricare le locandine.</li>
+<li><strong>Notifiche</strong>: chiesto solo quando accendi le notifiche.</li>
+<li><strong>Biometria/PIN</strong>: lo sblocco è gestito da Android; l'app non riceve né conserva dati biometrici.</li>
+</ul>
+<p>L'app non chiede posizione, fotocamera, microfono, contatti né accesso ai file. I file <code>.torrent</code> e i link magnet arrivano solo quando li condividi tu con l'app, e vengono aggiunti solo dopo una tua conferma.</p>
+<h2>5. Condivisione, vendita, finalità</h2>
+<p>Nessun dato viene venduto, ceduto o usato per pubblicità o profilazione. I dati sono trattati solo per far funzionare le funzioni che usi.</p>
+<h2>6. Sicurezza</h2>
+<p>Le schermate dell'app sono protette dalla cattura (screenshot e anteprime delle app recenti). Il collegamento HTTP non cifrato a un servizio è permesso solo se lo autorizzi esplicitamente per quel servizio. Il backup delle impostazioni che puoi esportare è cifrato con una password scelta da te: custodiscila, senza di essa il backup non si può aprire.</p>
+<h2>7. Minori</h2>
+<p>L'app non è destinata ai minori di 14 anni e non raccoglie consapevolmente dati di minori.</p>
+<h2>8. I tuoi diritti</h2>
+<p>Poiché lo sviluppatore non detiene tuoi dati, le richieste di accesso, rettifica o cancellazione si esercitano direttamente sull'app: puoi modificare o eliminare servizi e preferenze dalle Impostazioni, spegnere le notifiche (che cancella la copia degli accessi) o disinstallare l'app. Per domande scrivi al contatto indicato sopra. Hai diritto di proporre reclamo al Garante per la protezione dei dati personali.</p>
+<h2>9. Modifiche</h2>
+<p>Eventuali modifiche a questa informativa saranno pubblicate su questa pagina con la nuova data di aggiornamento.</p>
+</main></body></html>

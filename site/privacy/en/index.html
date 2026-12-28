@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARRGH Privacy Policy</title><meta name="robots" content="index,follow"><style>body{margin:0;font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff;color:#1b1b1f}
+main{max-width:46rem;margin:0 auto;padding:2rem 1.25rem 4rem}h1{font-size:2rem;line-height:1.2}h2{margin-top:2.2rem;font-size:1.3rem}
+a{color:#6b4dd6}code{background:rgba(127,127,127,.18);padding:.1em .35em;border-radius:4px}.lang{font-size:.95rem;margin-bottom:1rem}
+@media(prefers-color-scheme:dark){body{background:#11121a;color:#e6e6ee}a{color:#b9a6ff}}</style></head>
+<body><main><div class="lang"><a href="../">Italiano</a></div>
+<h1>ARRGH Privacy Policy</h1>
+<p>Last updated: December 12, 2026</p>
+<p>ARRGH is an Android app that works as a control panel for services that <strong>you</strong> install and manage on <strong>your</strong> servers (for example Sonarr, Radarr, Prowlarr, Seerr, Tautulli and download clients like Transmission, qBittorrent, Deluge, SABnzbd, NZBGet). This policy explains what data the app processes, where it goes and where it stays.</p>
+<p><strong>In short: the developer receives no data.</strong> ARRGH has no accounts, no developer servers, no ads, no analytics or crash reporting tools.</p>
+<h2>1. Data controller and contacts</h2>
+<p>Developer: The Pirate Studio<br>
+Privacy contact: <a href="mailto:support@arrgh.app">support@arrgh.app</a></p>
+<p>Since the app does not transmit data to the developer, the developer does not retain any personal data of app users. Data stays on your phone and on the servers you configure, of which you are the controller.</p>
+<h2>2. Data stored on the phone</h2>
+<p>Everything stays in the app's private storage, not accessible to other apps:</p>
+<ul>
+<li><strong>Service credentials</strong>: addresses, API keys, usernames and passwords of the services you add, plus any Cloudflare Access tokens and certificates. They are encrypted with AES-256-GCM and the key is stored in the Android Keystore (non-exportable). With the lock enabled (default), the key is only used after unlocking with biometrics or PIN.</li>
+<li><strong>Preferences</strong>: theme, filters, hidden libraries, excluded indexers, recent Prowlarr searches, favorite folders, matches between downloads and artwork.</li>
+<li><strong>Cached images</strong>: posters and backgrounds already downloaded, to avoid downloading them again.</li>
+<li><strong>Widgets</strong>: if you enable them, the numbers you choose (for example speed and active downloads) are stored in plain text so they can be shown on the Home screen even with the app locked. No keys or passwords.</li>
+<li><strong>Notifications</strong> (optional, off by default): if you turn them on, the app keeps a second copy of the service credentials, encrypted in the Android Keystore but usable without unlocking, so it can check the services while the app is closed; it also keeps the state of the last check (IDs of in-progress downloads, date of the last arrival, request IDs). When you turn off notifications, the copy and the state are deleted.</li>
+</ul>
+<p>Android's automatic backup is disabled: this data does not end up in the phone's cloud backup. Uninstalling the app deletes it.</p>
+<h2>3. What the app connects to</h2>
+<ul>
+<li><strong>Your servers</strong>: the app only connects to the addresses you enter, to read and control the services (download list, library, requests, Plex stats via Tautulli). The data you see in the app (titles, watch history, names of your Plex users) comes from your servers and is not sent anywhere else.</li>
+<li><strong>Artwork from TMDB and TheTVDB</strong>: images for titles that are not on your servers (download covers, Discover titles) are downloaded directly from <code>image.tmdb.org</code> or from the image servers indicated by Sonarr, Radarr and Seerr (for example TheTVDB). As with any image on the web, those services see the phone's IP address and which image is requested. The app sends them nothing else. The policies of <a href="https://www.themoviedb.org/privacy-policy" rel="noopener">TMDB</a> and <a href="https://thetvdb.com" rel="noopener">TheTVDB</a> apply.</li>
+<li><strong>Wake-on-LAN</strong> (if you use it): the app sends a wake-up packet on your local network.</li>
+<li><strong>Google Play</strong>: installation, updates and any payment go through Google Play under Google's terms. The developer does not receive your payment data.</li>
+</ul>
+<p>The app does not use push notification services: notifications are computed on the phone.</p>
+<h2>4. Android permissions</h2>
+<ul>
+<li><strong>Internet</strong>: to connect to your servers and download artwork.</li>
+<li><strong>Notifications</strong>: requested only when you turn on notifications.</li>
+<li><strong>Biometrics/PIN</strong>: unlocking is handled by Android; the app does not receive or store biometric data.</li>
+</ul>
+<p>The app does not request location, camera, microphone, contacts or file access. <code>.torrent</code> files and magnet links only arrive when you share them with the app, and are only added after your confirmation.</p>
+<h2>5. Sharing, selling, purposes</h2>
+<p>No data is sold, transferred or used for advertising or profiling. Data is processed only to make the features you use work.</p>
+<h2>6. Security</h2>
+<p>The app's screens are protected against capture (screenshots and recent apps previews). Unencrypted HTTP connections to a service are only allowed if you explicitly authorize them for that service. The settings backup you can export is encrypted with a password of your choice: keep it safe, without it the backup cannot be opened.</p>
+<h2>7. Minors</h2>
+<p>The app is not intended for children under 14 and does not knowingly collect data from minors.</p>
+<h2>8. Your rights</h2>
+<p>Since the developer holds no data about you, requests for access, rectification or erasure are exercised directly in the app: you can modify or delete services and preferences from Settings, turn off notifications (which deletes the credentials copy) or uninstall the app. For questions, write to the contact above. You have the right to lodge a complaint with the Italian Data Protection Authority (Garante per la protezione dei dati personali).</p>
+<h2>9. Changes</h2>
+<p>Any changes to this policy will be published on this page with the new update date.</p>
+</main></body></html>

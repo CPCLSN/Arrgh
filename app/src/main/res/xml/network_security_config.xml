@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Il cleartext e' permesso a livello di sistema ma limitato nel codice (Http.client): solo profili con allowHttp e solo verso la rete locale. -->
+    <base-config cleartextTrafficPermitted="true" />
+    <!-- SOLO build debug: fiducia nelle CA installate dall'utente (per esempio la CA interna di casa). La release non le accetta. -->
+    <debug-overrides><trust-anchors><certificates src="system" /><certificates src="user" /></trust-anchors></debug-overrides>
+</network-security-config>

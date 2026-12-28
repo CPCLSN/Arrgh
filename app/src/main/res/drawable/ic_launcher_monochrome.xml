@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Versione monocromatica (icone a tema Android 13+) del marchio -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:pivotX="51" android:pivotY="57.8" android:scaleX="0.88" android:scaleY="0.88" android:translateX="3" android:translateY="-3.8">
+        <path android:pathData="M70.88 46.36 C76.6 57.85 72.69 71.8 61.83 78.65 C50.98 85.49 36.7 83 28.8 72.89 C20.9 62.78 21.94 48.32 31.21 39.45 C40.47 30.57 54.96 30.15 64.72 38.48 L71.03 33.55 L77.19 41.43 Z M67.26 45.63 C73.59 55.63 70.96 68.84 61.28 75.65 C51.61 82.46 38.29 80.49 31.01 71.17 C23.72 61.84 25.03 48.44 33.98 40.71 C42.93 32.97 56.38 33.61 64.55 42.17 L70.55 37.48 L73.26 40.95 Z" android:fillColor="#FF000000" android:fillType="evenOdd" />
+        <path android:pathData="M34.78 76.7 C37.06 74.9 41.64 74.9 43.93 76.7 C46.21 74.9 50.79 74.9 53.07 76.7 C55.36 74.9 59.94 74.9 62.22 76.7 C54.01 82.57 42.99 82.57 34.78 76.7 Z" android:fillColor="#FF000000" />
+        <path android:pathData="M77.99 39.53 L81.14 37.07 L76.22 30.77 L73.07 33.23 Z" android:fillColor="#FF000000" />
+        <path android:pathData="M33.2 62.3 L41.36 62.3 L41.87 63.63 L58.19 63.63 L64.31 59.55 C62.78 67.71 58.19 72.3 51.56 72.3 L42.38 72.3 C37.28 72.3 34.22 68.73 33.2 62.3 Z" android:fillColor="#FF000000" />
+        <path android:pathData="M47.17 60.06 L49.83 60.06 L49.83 64.14 L47.17 64.14 Z" android:fillColor="#FF000000" />
+        <path android:pathData="M38.81 40.68 L58.19 40.68 C59.62 47.46 60.54 54.25 59.72 60.06 C53.44 61.49 43.56 61.49 37.28 60.06 C36.46 54.25 37.38 47.46 38.81 40.68 Z M43.81 53.08 C41.73 50.6 41.94 46.92 44.3 44.69 C46.66 42.47 50.34 42.47 52.7 44.69 C55.06 46.92 55.27 50.6 53.19 53.08 L51.68 56.61 L45.32 56.61 Z" android:fillColor="#FF000000" android:fillType="evenOdd" />
+        <path android:pathData="M47.64 49.88 C47.64 50.86 46.85 51.66 45.87 51.66 C44.89 51.66 44.09 50.86 44.09 49.88 C44.09 48.9 44.89 48.11 45.87 48.11 C46.85 48.11 47.64 48.9 47.64 49.88 Z" android:fillColor="#FF000000" />
+        <path android:pathData="M52.91 49.88 C52.91 50.86 52.11 51.66 51.13 51.66 C50.15 51.66 49.36 50.86 49.36 49.88 C49.36 48.9 50.15 48.11 51.13 48.11 C52.11 48.11 52.91 48.9 52.91 49.88 Z" android:fillColor="#FF000000" />
+    </group>
+</vector>
