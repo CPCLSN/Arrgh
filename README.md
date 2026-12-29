@@ -9,6 +9,14 @@ Package `app.arrgh.android` · [Google Play](https://play.google.com/store/apps/
 
 ARRGH is a control panel for software you already run. It contains no server, indexer, downloader or content, and it is not affiliated with any of the projects it connects to. Sonarr, Radarr, Prowlarr, Seerr, Tautulli, Plex, Transmission, qBittorrent, Deluge, SABnzbd and NZBGet are trademarks of their respective owners.
 
+<p align="center">
+  <img src="docs/img/dashboard.png" width="23%" alt="Dashboard">
+  <img src="docs/img/downloads.png" width="23%" alt="Downloads">
+  <img src="docs/img/library.png" width="23%" alt="Library">
+  <img src="docs/img/explore.png" width="23%" alt="Explore">
+</p>
+<p align="center"><sub>Screenshots from the built-in demo mode: all titles and data are made up.</sub></p>
+
 ## What it does
 - **Dashboard**: what just arrived, what is downloading, free disk space and the health of each service.
 - **Downloads**: live list from Transmission, qBittorrent, Deluge, SABnzbd or NZBGet, with cover art matched through Radarr/Sonarr, pause/resume, speed limits, and adding a magnet link or `.torrent` from the Android share sheet.
