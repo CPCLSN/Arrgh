@@ -17,7 +17,7 @@ ARRGH e' un pannello di controllo per software che gia' usi. Non contiene server
 - **Piu' server insieme**, con indirizzo LAN e di riserva remoto, Wake-on-LAN, intestazioni HTTP personalizzate e token Cloudflare Access, certificati fissati o CA personale.
 - **Notifiche facoltative** calcolate sul telefono (WorkManager, circa ogni 15 minuti, nessun servizio push, spente di default) e widget nella schermata Home.
 - **Modalita' demo** con dati di esempio, per provare l'app senza collegare nulla.
-- Interfaccia in italiano e inglese, tema chiaro o scuro come il telefono, Android 12 o successivo.
+- Interfaccia in italiano e inglese, tre stili grafici piu' tema chiaro o scuro come il telefono, Android 12 o successivo.
 
 ## Privacy e sicurezza
 - Nessun server dello sviluppatore: l'app contatta solo i server che configuri. Unica eccezione: le locandine, caricate direttamente da TMDB/TheTVDB.
@@ -36,9 +36,12 @@ gradle :app:assembleDebug :app:testDebugUnitTest
 I test (solo JVM, senza emulatore) coprono i client di rete con un server finto, il pinning TLS, il vault cifrato e i dati demo. `python3 tools/check-i18n.py` controlla che le stringhe italiane e inglesi restino allineate. La firma di rilascio legge la chiave da variabili d'ambiente, mai dal repository: vedi [docs/RELEASE.md](docs/RELEASE.md).
 
 ## Documentazione
-- [docs/ARCHITETTURA.md](docs/ARCHITETTURA.md): com'e' fatta l'app, sicurezza, test, build, come aggiungere un servizio.
+- [docs/ARCHITETTURA.md](docs/ARCHITETTURA.md): com'e' fatta l'app, sicurezza, test, build, come aggiungere un servizio (anche in inglese: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)).
 - [docs/PRIVACY.md](docs/PRIVACY.md) / [docs/PRIVACY.en.md](docs/PRIVACY.en.md): informativa sulla privacy.
 - [docs/RELEASE.md](docs/RELEASE.md): firma e release.
+
+## Uso di AI
+Gran parte del codice e' stata scritta con l'aiuto di un assistente AI (Claude Code), sotto la direzione del manutentore. Il progetto ha 98 test, e' stato controllato con revisioni di sicurezza indipendenti assistite da AI e con un analizzatore di segreti (gitleaks), e il sorgente e' pubblico: puoi verificarlo tu stesso.
 
 ## Contribuire
 Segnalazioni e idee sono benvenute come issue su GitHub. Non inserire chiavi API, password o indirizzi privati nelle issue.

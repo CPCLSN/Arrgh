@@ -17,7 +17,7 @@ ARRGH is a control panel for software you already run. It contains no server, in
 - **Several servers at once**, with a LAN address and a remote fallback, Wake-on-LAN, custom HTTP headers and Cloudflare Access tokens, pinned certificates or your own CA.
 - **Optional notifications** computed on the phone (WorkManager, about every 15 minutes, no push service, off by default) and a home-screen widget.
 - **Demo mode** with built-in sample data, so you can look around before connecting anything.
-- English and Italian UI, light and dark theme following the phone, Android 12 or newer.
+- English and Italian UI, three visual styles plus light/dark following the phone, Android 12 or newer.
 
 ## Privacy and security
 - No developer-operated server: the app only contacts the servers you configure. The one exception is cover art, which is loaded directly from TMDB/TheTVDB.
@@ -40,9 +40,12 @@ The unit tests (JVM only, no emulator) cover the network clients with a mock web
 Release signing reads the key from environment variables and never from the repository: see [docs/RELEASE.md](docs/RELEASE.md).
 
 ## Documentation
-- [docs/ARCHITETTURA.md](docs/ARCHITETTURA.md): how the app is built, security model, tests, build, how to add a service (written in Italian for now).
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): how the app is built, security model, tests, build, how to add a service (also in Italian: [docs/ARCHITETTURA.md](docs/ARCHITETTURA.md)).
 - [docs/PRIVACY.en.md](docs/PRIVACY.en.md) / [docs/PRIVACY.md](docs/PRIVACY.md): privacy policy (English / Italian).
 - [docs/RELEASE.md](docs/RELEASE.md): signing and release.
+
+## AI disclosure
+Much of the code was written with AI assistance (Claude Code) under the maintainer's direction. The project has 98 unit tests, was checked with independent AI-assisted security reviews and a secret scanner (gitleaks), and the source is fully public so you can check it yourself.
 
 ## Contributing
 Bug reports and ideas are welcome as GitHub issues. Please do not include API keys, passwords or private addresses in issues.

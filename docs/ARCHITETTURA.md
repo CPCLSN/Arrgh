@@ -1,6 +1,6 @@
 # ARRGH: architettura e guida per chi sviluppa
 
-Documento tecnico dell'app (aggiornato alla 0.38.2, 2026-12-29).
+Documento tecnico dell'app (aggiornato alla 0.38.2, 2026-12-29). English version: [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## 1. Cos'è
 App Android (Kotlin, Jetpack Compose, Material 3) che fa da pannello di controllo per i servizi che l'utente già ha a casa: Sonarr, Radarr, Prowlarr, Seerr, Tautulli e i client di download Transmission, qBittorrent, Deluge, SABnzbd, NZBGet. Nome pubblico **ARRGH** ("ARRGH Remains Gloriously Homemade"), sviluppatore **The Pirate Studio**, contatto support@arrgh.app, sito arrgh.app, licenza **GPL-3.0**, app a pagamento una tantum su Google Play.
@@ -70,7 +70,7 @@ ui/                    schermate Compose (vedi §6); components/ = mattoni riusa
   - timeout 8 s di connessione, 20 s di lettura (la ricerca interattiva delle release usa un client con timeout più lungo);
   - HTTP in chiaro permesso solo se `allowHttp` del servizio **e** `LocalNet.isLocalHost(host)` (RFC1918, loopback, link-local, ULA, CGNAT/Tailscale; risolve anche i nomi). Il manifest ammette il cleartext a livello di sistema, **il limite sta nel codice**.
   - `describeError()` traduce le eccezioni di rete in frasi chiare (indirizzo sconosciuto, connessione rifiutata, timeout, TLS, risposta non JSON = pagina HTML di un proxy).
-- **Certificati** per servizio (`Tls.kt`): *Sistema* (CA del telefono), *Fissa* (SHA-256 del certificato foglia, TOFU, nome host non verificato), *CA personale* (PEM importato come unica radice; adatto a CA interne che rinnovano il certificato).
+- **Certificati** per servizio (`Tls.kt`): *Sistema* (CA del telefono), *Fissa* (SHA-256 del certificato foglia, TOFU; solo il primo certificato della catena puo' corrispondere all'impronta; nome host non verificato), *CA personale* (PEM importato come unica radice; adatto a CA interne che rinnovano il certificato).
 - **Header personalizzati** e **Cloudflare Access** (service token condivisi fra servizi, `CfToken`, `cfTokenId` ha precedenza sugli header omonimi).
 - **Backup** (`Backup.kt`): password → PBKDF2-HMAC-SHA256 600.000 iterazioni → AES-256-GCM, intestazione autenticata (AAD). Formato testo `ARRGH1.` + base64url. Condivisibile come file, link `arrgh://import#…` o QR (disegnato con zxing, nessuna fotocamera nell'app). I servizi demo non entrano mai nel backup.
 - **Cosa resta su disco in chiaro** (e perché): preferenze di interfaccia (`ui`: ordinamenti, filtri, cartelle preferite, abbinamenti copertine) e l'istantanea del widget (`widget_snapshot`: solo i numeri scelti, mai credenziali). Con le notifiche accese esiste una **seconda copia degli accessi** (`notify_vault`) cifrata con una chiave del Keystore *non* legata allo sblocco, perché il lavoro in background non può chiedere la biometria; si cancella quando si spengono le notifiche.
@@ -110,7 +110,7 @@ Pensata per chi vuole provare l'app senza server. **Impostazioni → "Prova con 
 - Per aggiungere un endpoint al demo: estendere il ramo giusto di `Demo.kt` **e** il test in `DemoTest`.
 
 ## 11. Test
-`gradle :app:testDebugUnitTest` (97 test, JVM pura con `org.json` di test, MockWebServer e okhttp-tls; niente emulatore):
+`gradle :app:testDebugUnitTest` (98 test, JVM pura con `org.json` di test, MockWebServer e okhttp-tls; niente emulatore):
 - `CoreTest`: protocolli dei client contro MockWebServer (Transmission, Sonarr, Radarr, Tautulli, release/grab, magnet), vault e formato vecchio, token Cloudflare, TLS (certificato fissato/CA). `PolishTest`: messaggi d'errore, redirect al login, stato dei servizi e nuovi tentativi, titoli, orari, copertine. `DemoTest`: i client veri contro la demo, scritture ignorate, demo fuori dal backup. Le altre parti (qBittorrent, backup, notifiche…) hanno test sparsi nei file elencati dal report di Gradle.
 - `DelugeLiveTest` gira solo con `-Pdeluge.url=… -Pdeluge.hash=…` contro un Deluge vero.
 - **Anteprime di design** (`-Ppreviews`, Robolectric con grafica nativa): scrivono PNG in `design-previews/` (ignorata da git). Includono `StoreShotsTest` e `StoreIconTest`, che generano le immagini dello store. Non vedono bug di finestra/inset: per quelli serve l'emulatore.
@@ -137,4 +137,5 @@ Release firmata: `ARRGH_KEYSTORE=<file.jks> ARRGH_KS_PASS=<password> gradle :app
 - Le locandine arrivano da TMDB/TVDB direttamente (l'IP del telefono è visibile a quei servizi: dichiarato nell'informativa).
 - Il widget non si aggiorna con l'app bloccata e chiusa (scelta di sicurezza).
 - La finestra di sblocco di 120 s: un salvataggio dopo la scadenza chiede di nuovo lo sblocco.
+- Se l'indirizzo di casa di un servizio e' in HTTP (consentito esplicitamente dall'utente), su una Wi-Fi altrui un host diverso con lo stesso IP privato potrebbe ricevere le credenziali; con HTTPS e controllo del certificato il problema non c'e'.
 - Bug di layout con font al 150%+ e schermi grandi/orizzontale non sono stati verificati sistematicamente (in programma).
