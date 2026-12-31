@@ -1,5 +1,7 @@
 # ARRGH
 
+### [▶ Get ARRGH on Google Play](https://play.google.com/store/apps/details?id=app.arrgh.android)
+
 **An Android remote control for the services of your home media server.** It talks **only to your own servers**: no account, no cloud, no relay, no analytics, no telemetry.
 
 *ARRGH = ARRGH Remains Gloriously Homemade.* · Developer: The Pirate Studio · <support@arrgh.app> · [arrgh.app](https://arrgh.app)

@@ -1,5 +1,7 @@
 # ARRGH
 
+### [▶ Scarica ARRGH da Google Play](https://play.google.com/store/apps/details?id=app.arrgh.android)
+
 **Telecomando Android per i servizi del tuo media server di casa.** Parla **solo con i tuoi server**: nessun account, nessun cloud, nessun relay, nessuna analisi o telemetria.
 
 *ARRGH = ARRGH Remains Gloriously Homemade.* · Sviluppatore: The Pirate Studio · <support@arrgh.app> · [arrgh.app](https://arrgh.app)
